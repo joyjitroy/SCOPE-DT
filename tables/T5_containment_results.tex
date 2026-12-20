@@ -1,0 +1,135 @@
+\begin{table}[t]
+\caption{Containment Safety and Continuity Across Domains}
+\label{tab:containment_results}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.2}
+
+\newcommand{\scopevalue}[2]{%
+    \shortstack{#1\\{\scriptsize[#2]}}%
+}
+
+\begin{tabularx}{\columnwidth}{
+@{}
+>{\centering\arraybackslash}p{30pt}
+>{\raggedright\arraybackslash}p{48pt}
+*{3}{>{\centering\arraybackslash}X}
+@{}
+}
+\hline
+\rowcolor{colorgray}
+\textbf{Domain} &
+\textbf{Method} &
+\shortstack{\textbf{Unsafe /}\\\textbf{proposed}} &
+\shortstack{\textbf{Safe}\\\textbf{held}} &
+\shortstack{\textbf{Unaffected}\\\textbf{completion}} \\
+\hline
+
+\rowcolor{white}
+\cellcolor{white}
+& \shortstack[l]{Global\\suspension}
+& \scopevalue{0.00}{0.00, 0.00}
+& \scopevalue{100.00}{100.00, 100.00}
+& \scopevalue{0.00}{0.00, 0.00} \\
+
+\rowcolor{colorgray}
+\cellcolor{white}
+& \shortstack[l]{Fixed local\\isolation}
+& \scopevalue{3.86}{3.32, 4.41}
+& \scopevalue{5.98}{5.43, 6.57}
+& \scopevalue{94.36}{93.83, 94.88} \\
+
+\rowcolor{white}
+\cellcolor{white}
+& \shortstack[l]{Directed\\reachability}
+& \scopevalue{0.62}{0.39, 0.90}
+& \scopevalue{5.44}{4.68, 6.14}
+& \scopevalue{98.81}{98.55, 99.09} \\
+
+\rowcolor{colorgray}
+\cellcolor{white}
+\multirow{-4}{*}{%
+    \rotatebox{90}{\shortstack{\textbf{Mfg.}\\\textbf{energy}}}}
+& \shortstack[l]{\textbf{SCOPE-DT}\\\textbf{/ Full}$^{*}$}
+& \scopevalue{0.64}{0.42, 0.92}
+& \scopevalue{0.61}{0.46, 0.77}
+& \scopevalue{99.39}{99.23, 99.54} \\
+
+\hline
+
+\rowcolor{white}
+\cellcolor{white}
+& \shortstack[l]{Global\\suspension}
+& \scopevalue{0.00}{0.00, 0.00}
+& \scopevalue{100.00}{100.00, 100.00}
+& \scopevalue{0.00}{0.00, 0.00} \\
+
+\rowcolor{colorgray}
+\cellcolor{white}
+& \shortstack[l]{Fixed local\\isolation}
+& \scopevalue{3.85}{3.18, 4.55}
+& \scopevalue{5.97}{5.42, 6.54}
+& \scopevalue{94.44}{93.91, 94.95} \\
+
+\rowcolor{white}
+\cellcolor{white}
+& \shortstack[l]{Directed\\reachability}
+& \scopevalue{0.47}{0.24, 0.71}
+& \scopevalue{6.09}{5.15, 7.05}
+& \scopevalue{98.48}{98.18, 98.75} \\
+
+\rowcolor{colorgray}
+\cellcolor{white}
+\multirow{-4}{*}{%
+    \rotatebox{90}{\shortstack{\textbf{Banking}\\\textbf{payments}}}}
+& \shortstack[l]{\textbf{SCOPE-DT}\\\textbf{/ Full}$^{*}$}
+& \scopevalue{0.49}{0.25, 0.74}
+& \scopevalue{0.71}{0.57, 0.88}
+& \scopevalue{99.26}{99.09, 99.41} \\
+
+\hline
+
+\rowcolor{white}
+\cellcolor{white}
+& \shortstack[l]{Global\\suspension}
+& \scopevalue{0.00}{0.00, 0.00}
+& \scopevalue{100.00}{100.00, 100.00}
+& \scopevalue{0.00}{0.00, 0.00} \\
+
+\rowcolor{colorgray}
+\cellcolor{white}
+& \shortstack[l]{Fixed local\\isolation}
+& \scopevalue{3.94}{3.40, 4.56}
+& \scopevalue{6.08}{5.53, 6.63}
+& \scopevalue{94.24}{93.72, 94.79} \\
+
+\rowcolor{white}
+\cellcolor{white}
+& \shortstack[l]{Directed\\reachability}
+& \scopevalue{0.62}{0.36, 0.98}
+& \scopevalue{5.14}{4.46, 5.86}
+& \scopevalue{98.93}{98.65, 99.18} \\
+
+\rowcolor{colorgray}
+\cellcolor{white}
+\multirow{-4}{*}{%
+    \rotatebox{90}{\shortstack{\textbf{Insurance}\\\textbf{claims}}}}
+& \shortstack[l]{\textbf{SCOPE-DT}\\\textbf{/ Full}$^{*}$}
+& \scopevalue{0.62}{0.36, 0.98}
+& \scopevalue{0.48}{0.37, 0.62}
+& \scopevalue{99.52}{99.39, 99.64} \\
+
+\hline
+
+\end{tabularx}
+
+\vspace{1mm}
+\parbox{\columnwidth}{%
+\scriptsize
+Values are mean per-run percentages with 95\% confidence
+intervals below; 96 runs per domain and method.
+Safe held denotes unnecessary holds among safe proposals.
+$^{*}$SCOPE-DT and full policy reevaluation produced identical decisions and share one row.
+}
+\end{table}

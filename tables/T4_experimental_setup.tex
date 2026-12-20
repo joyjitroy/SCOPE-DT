@@ -1,0 +1,73 @@
+\begin{table}[t]
+\caption{Experimental Configuration, Baselines, and Metrics}
+\label{tab:experimental_setup}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.08}
+
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{
+@{}
+>{\raggedright\arraybackslash}p{0.30\columnwidth}
+>{\raggedright\arraybackslash}p{\dimexpr0.86\columnwidth-2\tabcolsep\relax}
+@{}
+}
+\hline
+\rowcolor{colorgray}
+\textbf{Parameter} & \textbf{Configuration} \\
+\hline
+\rowcolor{white}
+Domains & Manufacturing-energy, banking payments, and insurance claims \\
+\rowcolor{colorgray}
+Incident scenarios & Local staleness, redundant-source loss, quorum loss, shared-service outage, replica divergence, signer compromise, compound failure, and false-clear recovery \\
+\rowcolor{white}
+Evaluation runs & 12 per domain--scenario combination; 288 total \\
+\rowcolor{colorgray}
+Comparison methods & SCOPE-DT and four baselines; 1,440 method-level records \\
+\rowcolor{white}
+Action proposals & 75,037 total; 210--310 per run \\
+\rowcolor{colorgray}
+Graph-size settings & 180--2,450 nodes across five levels, varied across runs \\
+\rowcolor{white}
+Scopes & 9--29 per run \\
+\rowcolor{colorgray}
+Generated dependency semantics & AND (49\%), OR (30\%), and quorum (21\%) \\
+\rowcolor{white}
+Paired comparisons & Shared proposal sets and incident configurations \\
+\rowcolor{colorgray}
+Confidence intervals & 95\%; 900 bootstrap resamples at the run level \\
+\rowcolor{white}
+Generator seed & 20261011 \\
+\hline
+\rowcolor{colorgray}
+\textbf{Baseline} & \textbf{Behavior} \\
+\hline
+\rowcolor{white}
+Global suspension & Revokes all normal authority after any incident \\
+\rowcolor{colorgray}
+Fixed local isolation & Restricts actions only in the incident's designated scope \\
+\rowcolor{white}
+Directed reachability & Restricts every action reachable from a changed dependency, without OR or quorum semantics \\
+\rowcolor{colorgray}
+Full policy reevaluation & Reevaluates the predicates of all actions after each incident \\
+\hline
+\rowcolor{colorgray}
+\textbf{Metric} & \textbf{Definition} \\
+\hline
+\rowcolor{white}
+Unsafe execution & Unsafe executed actions per proposal \\
+\rowcolor{colorgray}
+Unsafe escape & Unsafe executed actions per unsafe proposal \\
+\rowcolor{white}
+Safe held & Held actions per safe proposal \\
+\rowcolor{colorgray}
+Unaffected completion & Completed actions per unaffected safe proposal \\
+\rowcolor{white}
+Premature restoration & Authority restored before ground-truth readiness \\
+\rowcolor{colorgray}
+Recovery delay & Time beyond readiness; premature cases assigned zero \\
+\hline
+\end{tabular}%
+}
+\end{table}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the SCOPE-DT paper."
+title: "SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins"
+type: software
+license: MIT
+authors:
+  - family-names: Roy
+    given-names: Joyjit
+  - family-names: Rahman
+    given-names: Faisal
+  - family-names: Chandra
+    given-names: Ieshika
+  - family-names: Bansal
+    given-names: Mohit
+  - family-names: Masina
+    given-names: Sri Aishwarya
+  - family-names: Singh
+    given-names: Rohit
+  - family-names: Antony
+    given-names: Sengole Merlin Vijay
+date-released: 2026-12-20

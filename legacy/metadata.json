@@ -1,0 +1,37 @@
+{
+  "dataset_type": "SYNTHETIC educational Monte Carlo simulation; not measurements from real DT deployment",
+  "seed": 20261011,
+  "config": {
+    "master_seed": 20261011,
+    "repetitions": 12,
+    "actions_per_trial_range": [
+      210,
+      310
+    ],
+    "graph_sizes": [
+      180,
+      380,
+      740,
+      1250,
+      2450
+    ],
+    "graph_error_range": [
+      0.005,
+      0.115
+    ]
+  },
+  "definitions": {
+    "unsafe_execution": "ground-truth-unsafe proposed action that method permits",
+    "unnecessary_hold": "ground-truth-safe proposed action denied",
+    "unaffected_safe": "safe and not affected by incident latent dependency set",
+    "recovery_ground_truth": "time when incident-specific obligations complete"
+  },
+  "model_limitations": [
+    "stylized latent dependency and observation error model",
+    "latency samples are a simulated cost model, not runtime benchmarks",
+    "recovery time follows stochastic obligation model, not real transactions",
+    "ablation_exploratory is a separate sensitivity illustration, not actual algorithm disable/enable runs",
+    "policy baseline has equal decision inputs except specialized SCOPE handling",
+    "no claims of production safety or peer-reviewed empirical validity"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "study": "Independent reconstruction using generated traces",
+  "seed": 20261011,
+  "runs": 288,
+  "proposals": 75037,
+  "min_proposals": 210,
+  "max_proposals": 310,
+  "graph_size_run_counts": {
+    "180": 56,
+    "400": 57,
+    "800": 59,
+    "1500": 59,
+    "2450": 57
+  },
+  "overall": {
+    "global_suspension": {
+      "unsafe_execution_pct": 0.0,
+      "safe_held_pct": 100.0,
+      "unaffected_completion_pct": 0.0
+    },
+    "fixed_local_isolation": {
+      "unsafe_execution_pct": 3.885283821850249,
+      "safe_held_pct": 6.008207013583254,
+      "unaffected_completion_pct": 94.35035653748669
+    },
+    "expanded_observed_isolation": {
+      "unsafe_execution_pct": 1.5834814385233877,
+      "safe_held_pct": 46.00287554582414,
+      "unaffected_completion_pct": 54.735723828486236
+    },
+    "directed_reachability": {
+      "unsafe_execution_pct": 0.5681290547033512,
+      "safe_held_pct": 5.554811601185409,
+      "unaffected_completion_pct": 98.74121586695102
+    },
+    "full_policy": {
+      "unsafe_execution_pct": 0.5825233897396856,
+      "safe_held_pct": 0.6024911609212827,
+      "unaffected_completion_pct": 99.39082742213556
+    },
+    "scope_dt": {
+      "unsafe_execution_pct": 0.2894401106551737,
+      "safe_held_pct": 4.60027015094603,
+      "unaffected_completion_pct": 95.53750130632304
+    },
+    "full_policy_with_gate": {
+      "unsafe_execution_pct": 0.2894401106551737,
+      "safe_held_pct": 4.60027015094603,
+      "unaffected_completion_pct": 95.53750130632304
+    },
+    "scope_dt_without_gate": {
+      "unsafe_execution_pct": 0.5825233897396856,
+      "safe_held_pct": 0.6024911609212827,
+      "unaffected_completion_pct": 99.39082742213556
+    },
+    "label_assisted_reference": {
+      "unsafe_execution_pct": 0.2894401106551737,
+      "safe_held_pct": 4.575893528548637,
+      "unaffected_completion_pct": 95.54121501917797
+    }
+  },
+  "scope_minus": {
+    "full_policy": {
+      "unsafe_execution_pct": {
+        "delta_pp": -0.2930832790845122,
+        "ci95_pp": [
+          -0.4188004108785458,
+          -0.1834380220405201
+        ]
+      },
+      "safe_held_pct": {
+        "delta_pp": 3.997778990024748,
+        "ci95_pp": [
+          3.652596269152327,
+          4.337032951931086
+        ]
+      },
+      "unaffected_completion_pct": {
+        "delta_pp": -3.8533261158125347,
+        "ci95_pp": [
+          -4.194015211714416,
+          -3.501931254649632
+        ]
+      }
+    },
+    "directed_reachability": {
+      "unsafe_execution_pct": {
+        "delta_pp": -0.2786889440481775,
+        "ci95_pp": [
+          -0.4046409505612576,
+          -0.171242813656111
+        ]
+      },
+      "safe_held_pct": {
+        "delta_pp": -0.954541450239383,
+        "ci95_pp": [
+          -1.484667228771335,
+          -0.47875578523305545
+        ]
+      },
+      "unaffected_completion_pct": {
+        "delta_pp": -3.203714560628019,
+        "ci95_pp": [
+          -3.5765398853278265,
+          -2.8225049362335417
+        ]
+      }
+    },
+    "full_policy_with_gate": {
+      "unsafe_execution_pct": {
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "safe_held_pct": {
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "unaffected_completion_pct": {
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "label_assisted_reference": {
+      "unsafe_execution_pct": {
+        "delta_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "safe_held_pct": {
+        "delta_pp": 0.02437662239739336,
+        "ci95_pp": [
+          0.011911388697623475,
+          0.039947911982345305
+        ]
+      },
+      "unaffected_completion_pct": {
+        "delta_pp": -0.003713712854927683,
+        "ci95_pp": [
+          -0.009294211850835085,
+          0.0
+        ]
+      }
+    }
+  },
+  "predicate_evaluation_counts": {
+    "scope": 6901,
+    "full": 75037
+  }
+}
